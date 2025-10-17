@@ -61,9 +61,13 @@ Escolha o sabor:
 > 3
 
 --- Ingredientes para pizza de 35 cm ---
+
 Farinha de trigo: 430 g
+
 Água: 270 ml
+
 Sal: 7 g
+
 Fermento biológico: 4 g
 
 Toppings: frango desfiado, catupiry, orégano e azeitonas
